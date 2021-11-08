@@ -10,15 +10,22 @@
 - y = y-as coördinaat 
 - rx = horizontale hoekradius van de rect
 
+Bron: https://developer.mozilla.org/en-US/docs/Web/SVG/Element/rect
+
+
 ## circle attributes
 
 - cx = x-as coördinaat van het middelpunt van de cirkel
 - cy = y-as coördinaat van het middelpunt van de cirkel
 - r = radius
 
+Bron: https://developer.mozilla.org/en-US/docs/Web/SVG/Element/circle
+
 ## path attributes
 
 - d = defineert de vorm van de path
+
+Bron: https://developer.mozilla.org/en-US/docs/Web/SVG/Element/path
 
 ## Algemene attributes
 
