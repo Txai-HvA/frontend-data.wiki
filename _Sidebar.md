@@ -1,7 +1,7 @@
 # Inhoudsopgave
 
 ## [🏠 1 Home](https://github.com/Txai-HvA/frontend-data/wiki)
-## [💡 2 De opdracht en Concept]()
+## [💡 2 De opdracht en Concept](https://github.com/Txai-HvA/frontend-data/wiki/2-De-opdracht-en-Concept)
 ## [🔎 3 Research](https://github.com/Txai-HvA/frontend-data/wiki/3-Research)
 ## [💾 4 ]()
 ## [📓 5 Logboek](https://github.com/Txai-HvA/frontend-data/wiki/5-Logboek)
