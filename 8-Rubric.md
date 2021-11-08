@@ -1,0 +1,1 @@
+Voor het vak functional programming zal ik op de volgende punten beoordeeld worden.
