@@ -8,5 +8,5 @@
 - [Dag 1 (8 november)](https://github.com/Txai-HvA/frontend-data/wiki/5-Logboek#dag-1)
 ## [⭐ 6 Peer Review]()
 ## [🔮 7 Wat ik nog had willen doen]()
-## [✔️ 8 Rubric]()
+## [✔️ 8 Rubric](https://github.com/Txai-HvA/frontend-data/wiki/8-Rubric)
 ## [🔗 9 Bronnenlijst](https://github.com/Txai-HvA/frontend-data/wiki/9-Bronnenlijst)
