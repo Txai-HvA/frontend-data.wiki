@@ -1,1 +1,1 @@
-.
+Deze wiki bevat informatie over het concept en de research die ik heb gedaan. Ook ga ik het hebben over de functies die ik heb geschreven. Tenslotte is er ook een dagelijkse logboek, peer review en de bronnenlijst.
