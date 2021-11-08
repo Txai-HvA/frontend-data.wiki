@@ -27,6 +27,12 @@ Bron: https://developer.mozilla.org/en-US/docs/Web/SVG/Element/circle
 
 Bron: https://developer.mozilla.org/en-US/docs/Web/SVG/Element/path
 
+## mask
+
+Het mask-attribuut is een presentatie-attribuut dat voornamelijk wordt gebruikt om een bepaald <mask>-element te binden aan het element waartoe het attribuut behoort. 
+
+Bron: https://developer.mozilla.org/en-US/docs/Web/SVG/Attribute/mask
+
 ## Algemene attributes
 
 - fill = vul kleur
@@ -34,3 +40,4 @@ Bron: https://developer.mozilla.org/en-US/docs/Web/SVG/Element/path
 - stroke = omlijning kleur
 - stroke-width = omlijning breedte
 - stroke-opacity = omlijning doorzichtigheid
+
