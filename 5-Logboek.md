@@ -1,4 +1,4 @@
-# Dag 1 
+# Dag 1 (8 november)
 
 Vandaag heb ik gekeken wat er allemaal mogelijk is met SVG (rect, circle, path, attributen) en ik heb hiervan de kennis toegepast op [de svg afbeelding uit deze repo](https://github.com/Razpudding/svg-experiment).
 
@@ -13,3 +13,7 @@ Verder heb ik schetsen gemaakt van de grafieken die ik wil maken met d3. De graf
 
 ![Eerste schets](https://i.imgur.com/vimVraW.png)
 ![Tweede schets](https://i.imgur.com/qt409yk.png)
+
+# Dag 2 (9 november)
+
+.
