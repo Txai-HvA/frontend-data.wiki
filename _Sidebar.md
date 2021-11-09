@@ -5,7 +5,7 @@
 ## [🔎 3 Research](https://github.com/Txai-HvA/frontend-data/wiki/3-Research)
 ## [💾 4 ]()
 ## [📓 5 Logboek](https://github.com/Txai-HvA/frontend-data/wiki/5-Logboek)
-- [Dag 1 (8 november)](https://github.com/Txai-HvA/frontend-data/wiki/5-Logboek#dag-1)
+- [Dag 1 (8 november)](https://github.com/Txai-HvA/frontend-data/wiki/5-Logboek#dag-1-8-november)
 ## [⭐ 6 Peer Review]()
 ## [🔮 7 Wat ik nog had willen doen]()
 ## [✔️ 8 Rubric](https://github.com/Txai-HvA/frontend-data/wiki/8-Rubric)
