@@ -16,4 +16,7 @@ Verder heb ik schetsen gemaakt van de grafieken die ik wil maken met d3. De graf
 
 # Dag 2 (9 november)
 
-.
+Vandaag heb ik [D3-Node](https://www.npmjs.com/package/d3-node) package geinstalleerd. Bij de semi-live coding sessie werd npm afgeraden, dus ben ik het maar niet gaan gebruiken. 
+
+Ik heb naar een tutorials gekeken over d3. De [eerste](https://www.youtube.com/watch?v=BDpBAFvdjYo) was goed te volgen, maar die maakte niet gebruik van geen enter(), update() en exit(). Vervolgens ben ik gaan kijken naar de [tutorial](https://www.sgratzl.com/d3tutorial/) van Samuel Gratzl. Ik ben dit gaan aanpassen zodat dit gaat werken met mijn data en ik ben begonnen met het maken van filters. Op dit moment werken de filters niet tegelijk. Ook heb geprobeerd een plaatje toe te voegen per bar, maar dat is nog niet gelukt. Waarschijnlijk ga ik morgen kijken hoe ik het laat werken met de LastFM data.
+
