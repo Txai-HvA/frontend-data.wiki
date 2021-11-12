@@ -47,3 +47,9 @@ Namen worden meer naar links verplaatst naast de afbeeldingen. De x axis lijn is
 
 # Dag 5 (12 november)
 
+Vandaag heb ik de playCount labels op de bars gekregen door te kijken naar 3 verschillende bronnen ([1](http://jsfiddle.net/enigmarm/3HL4a/13/), [2](https://stackoverflow.com/questions/42491106/add-labels-to-bar-chart-d3), [3](http://bl.ocks.org/chule/8097388))
+
+Verder heb ik er voor gezorgt dat de labels [infaden](https://stackoverflow.com/questions/43300959/d3-ease-fade-image-in). Ik ben van een top 50 favorite songs naar top 20 gegaan, omdat het te veel tekst is.
+
+Wat ik nog wil doen:
+- Als het aantal nummers veranderd wordt, moet de grafiek niet mee scalen, maar de bars moeten verdwijnen
