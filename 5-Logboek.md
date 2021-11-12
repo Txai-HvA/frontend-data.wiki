@@ -43,3 +43,4 @@ While we allow API users to have access to a lot of data through the API, it has
 
 Namen worden meer naar links verplaatst naast de afbeeldingen. De x axis lijn is nu verborgen, omdat ik het aantal plays in de bars wil hebben. Ook is de y axis lijn verborgen. 
 
+[Barchart](https://i.gyazo.com/2c5a410f731ddcf471794c55d6e798d9.mp4)
