@@ -53,3 +53,7 @@ Verder heb ik er voor gezorgt dat de labels [infaden](https://stackoverflow.com/
 
 Wat ik nog wil doen:
 - Als het aantal nummers veranderd wordt, moet de grafiek niet mee scalen, maar de bars moeten verdwijnen
+
+# Dag 6 (15 november)
+
+.
