@@ -56,4 +56,4 @@ Wat ik nog wil doen:
 
 # Dag 6 (15 november)
 
-Als het aantal nummers veranderd wordt, worden de afbeeldingen en labels mee gescaled.
+Als het aantal nummers veranderd wordt, worden de afbeeldingen en labels nu mee gescaled. Top favorite songs heeft nu een minimum van 5 en een maximum van 20. Verder heb ik de styling aangepast.
