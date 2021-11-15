@@ -52,8 +52,8 @@ Vandaag heb ik de playCount labels op de bars gekregen door te kijken naar 3 ver
 Verder heb ik er voor gezorgt dat de labels [infaden](https://stackoverflow.com/questions/43300959/d3-ease-fade-image-in). Ik ben van een top 50 favorite songs naar top 20 gegaan, omdat het te veel tekst is.
 
 Wat ik nog wil doen:
-- Als het aantal nummers veranderd wordt, moet de grafiek niet mee scalen, maar de bars moeten verdwijnen
+- Als het aantal nummers veranderd wordt, moeten de afbeeldingen en labels meescalen
 
 # Dag 6 (15 november)
 
-.
+Als het aantal nummers veranderd wordt, worden de afbeeldingen en labels mee gescaled.
