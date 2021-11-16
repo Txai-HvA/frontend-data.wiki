@@ -30,3 +30,5 @@ GeeksforGeeks. (2019, 30 juli). D3.js | d3.scaleBand() Function. Geraadpleegd op
 
 Understanding D3 domain and ranges. (2017, 23 maart). Stack Overflow. Geraadpleegd op 16 november 2021, van https://stackoverflow.com/questions/42973502/understanding-d3-domain-and-ranges
 
+Scale functions. (2021, 12 mei). D3 in Depth. Geraadpleegd op 16 november 2021, van https://www.d3indepth.com/scales/#scales-with-continuous-input-and-discrete-output
+
