@@ -61,3 +61,16 @@ Als het aantal nummers veranderd wordt, worden de afbeeldingen en labels nu mee 
 # Dag 7 (16 november)
 
 .
+
+# Dag 8 (17 november)
+
+.
+
+# Dag 9 (18 november)
+
+.
+
+
+# Dag 10 (19 november)
+
+.
