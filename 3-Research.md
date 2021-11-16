@@ -124,6 +124,33 @@ d3.scaleBand().domain(array of values).range(array of values);
 const yscale = d3.scaleBand().rangeRound([0, height]).paddingInner(0.2);
 ```
 
+## .domain()
+
+domain is de complete set van waardes (Stack Overflow, 2017). In het voorbeeld hieronder zijn dat 33 & 64. 
+
+```javascript
+let scale = d3.scale.linear().domain([33, 64]).range([0, 600]);
+```
+
+In mijn code hieronder zijn dat 0 & 20.
+
+```javascript
+  let quantizeScaleBars = d3.scaleQuantize()
+    .domain([0, 20])
+      .range(["#a5ffef", "#cdf564", "#cb1582", "#191414", "#ffffff"]);
+```
+
+# .scaleQuantize()
+
+scaleQuantize accepteert continue input en output een aantal discrete hoeveelheden die worden gedefinieerd door de range (D3 in Depth, 2021). In het geval van mijn code hieronder is de range "#a5ffef", "#cdf564", "#cb1582", "#191414" & "#ffffff". In het domain gaat van 0 t/m 20. Er zijn 20 bars en 5 kleuren. Dat houdt in dat elke 4 bars een andere kleur krijgen.
+
+```javascript
+  let quantizeScaleBars = d3.scaleQuantize()
+    .domain([0, 20])
+      .range(["#a5ffef", "#cdf564", "#cb1582", "#191414", "#ffffff"]);
+```
+
+
 
 
 
