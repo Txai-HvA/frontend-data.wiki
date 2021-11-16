@@ -140,7 +140,7 @@ In mijn code hieronder zijn dat 0 & 20.
       .range(["#a5ffef", "#cdf564", "#cb1582", "#191414", "#ffffff"]);
 ```
 
-# .scaleQuantize()
+## .scaleQuantize()
 
 scaleQuantize accepteert continue input en output een aantal discrete hoeveelheden die worden gedefinieerd door de range (D3 in Depth, 2021). In het geval van mijn code hieronder is de range "#a5ffef", "#cdf564", "#cb1582", "#191414" & "#ffffff". In het domain gaat van 0 t/m 20. Er zijn 20 bars en 5 kleuren. Dat houdt in dat elke 4 bars een andere kleur krijgen.
 
