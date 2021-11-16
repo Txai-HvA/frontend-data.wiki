@@ -13,6 +13,6 @@
 - [Dag 6 (15 november)](https://github.com/Txai-HvA/frontend-data/wiki/5-Logboek#dag-6-15-november)
 - [Dag 7 (16 november)](https://github.com/Txai-HvA/frontend-data/wiki/5-Logboek#dag-7-16-november)
 ## [⭐ 6 Peer Review](https://github.com/Txai-HvA/frontend-data/wiki/6-Peer-Review)
-## [🔮 7 Wat ik nog had willen doen]()
+## [🔮 7 Wat ik nog had willen doen](https://github.com/Txai-HvA/frontend-data/wiki/7-Wat-ik-nog-had-willen-doen)
 ## [✔️ 8 Rubric](https://github.com/Txai-HvA/frontend-data/wiki/8-Rubric)
 ## [🔗 9 Bronnenlijst](https://github.com/Txai-HvA/frontend-data/wiki/9-Bronnenlijst)
