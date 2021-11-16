@@ -42,3 +42,23 @@ Het mask-attribuut is een presentatie-attribuut dat voornamelijk wordt gebruikt 
 - stroke-opacity = omlijning doorzichtigheid
 
 (MDN, 2021)
+
+# enter(), update() & exit()
+
+## enter()
+
+De enter-functie moet een element toevoegen aan elk element van de enter-selectie. De enter-selectie bestaat uit 'placeholder'-elementen die de elementen vertegenwoordigen die moeten worden toegevoegd.
+
+![enter()](https://i.gyazo.com/fa58cce86b2f387c564eaf73a562f025.png)
+
+## update()
+
+De update-functie is optioneel en stelt je in staat om bestaande DOM elementen te updaten.
+
+![update()](https://i.gyazo.com/6309dbf7a4e64e93b170817010c426ac.png)
+
+## exit()
+
+De exit-functie is ook optioneel en verwerkt DOM elementen die moeten worden verwijderd. 
+
+![exit()](https://i.gyazo.com/eb8242f8ad0e7dee54771fb54e9ee272.png)
