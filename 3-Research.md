@@ -43,7 +43,7 @@ Het mask-attribuut is een presentatie-attribuut dat voornamelijk wordt gebruikt 
 
 (MDN, 2021)
 
-# join(), enter(), update() & exit()
+# d3
 
 ## join()
 
@@ -80,6 +80,8 @@ De update-functie is optioneel en stelt je in staat om bestaande DOM elementen t
 
 De exit-functie is ook optioneel en verwerkt DOM elementen die moeten worden verwijderd (D3 in Depth, 2021). 
 
+**In mijn code**
+
 ```javascript
   // DATA JOIN
   const rect = g.selectAll('rect').data(new_data).join(
@@ -97,5 +99,31 @@ De exit-functie is ook optioneel en verwerkt DOM elementen die moeten worden ver
     (exit) => exit.remove()
   );
 ```
+
+## .scaleLinear()
+
+De .scaleLinear() methode wordt gebruikt om een visueel scale punt te maken. Deze methode wordt gebruikt om data values om te zetten in visuele variabelen (GeeksforGeeks, 2020). 
+
+```javascript
+const xscale = d3.scaleLinear().range([0, width]);
+```
+
+## .scaleBand()
+
+De .scaleBand() methode wordt gebruikt om een nieuwe bandschaal te construeren met het domain gespecificeerd als een array van waardes en de range als de minimale en maximale omvang van de banden. Deze functie splitst het bereik op in n banden waarbij n het aantal waarden in de domain array is (GeeksforGeeks, 2019). 
+
+**Voorbeeld**
+
+```javascript
+d3.scaleBand().domain(array of values).range(array of values);
+```
+
+**In mijn code**
+
+```javascript
+const yscale = d3.scaleBand().rangeRound([0, height]).paddingInner(0.2);
+```
+
+
 
 
