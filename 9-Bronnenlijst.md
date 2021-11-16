@@ -24,5 +24,5 @@ npm: d3-node. (2021, 11 augustus). Npm. Geraadpleegd op 16 november 2021, van ht
 
 GitHub - Razpudding/svg-experiment: A little experiment to play with SVG elements and possible animation. (z.d.). GitHub. Geraadpleegd op 16 november 2021, van https://github.com/Razpudding/svg-experiment
 
-
+GeeksforGeeks. (2020, 19 augustus). D3.js scaleLinear() method. Geraadpleegd op 16 november 2021, van https://www.geeksforgeeks.org/d3-js-scalelinear-method/
 
