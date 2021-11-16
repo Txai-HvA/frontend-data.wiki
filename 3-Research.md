@@ -47,13 +47,13 @@ Het mask-attribuut is een presentatie-attribuut dat voornamelijk wordt gebruikt 
 
 ## join()
 
-Een data-join creëert een overeenkomst tussen een array van data en een selectie van HTML- of SVG-elementen (DOM elementen). 
+Een data-join creëert een overeenkomst tussen een array van data en een selectie van HTML- of SVG-elementen (DOM elementen) (D3 in Depth, 2021).
 
 Een array joinen met HTML/SVG-elementen betekent dat: 
 - HTML- (of SVG-)elementen worden toegevoegd of verwijderd zodat elk array-element een bijbehorend HTML- (of SVG-)element heeft 
 - Elk HTML/SVG-element kan worden gepositioneerd, vergroot/verkleint en gestyled volgens de waarde van het bijbehorende array-element 
 
-Voorbeeld
+**Voorbeeld**
 
 ```javascript
 d3.select(container)
