@@ -12,4 +12,17 @@ Enter, exit and update. (2021, 12 mei). D3 in Depth. Geraadpleegd op 16 november
 
 Data joins. (2021, 11 mei). D3 in Depth. Geraadpleegd op 16 november 2021, van https://www.d3indepth.com/datajoins/
 
+d3.ease fade image in. (2017, 8 april). Stack Overflow. Geraadpleegd op 16 november 2021, van https://stackoverflow.com/questions/43300959/d3-ease-fade-image-in
+
+Bar Chart Composed of Images (“In One Chart”). (z.d.). bl.ocks.org. Geraadpleegd op 16 november 2021, van http://bl.ocks.org/hwangmoretime/c2c7128c5226f9199f87
+
+D3 Tutorial. (z.d.). Sgratzl.Com. Geraadpleegd op 16 november 2021, van https://www.sgratzl.com/d3tutorial/
+
+D3.js Tutorial - Making a Bar Chart Graph. (2020, 17 mei). YouTube. Geraadpleegd op 16 november 2021, van https://www.youtube.com/watch?v=BDpBAFvdjYo
+
+npm: d3-node. (2021, 11 augustus). Npm. Geraadpleegd op 16 november 2021, van https://www.npmjs.com/package/d3-node
+
+GitHub - Razpudding/svg-experiment: A little experiment to play with SVG elements and possible animation. (z.d.). GitHub. Geraadpleegd op 16 november 2021, van https://github.com/Razpudding/svg-experiment
+
+
 
