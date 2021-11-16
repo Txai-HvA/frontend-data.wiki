@@ -1,2 +1,2 @@
-De opdracht is het maken van een data visualisatie (met de d3 library) gebaseerd op gegeven data waar data kunnen worden verkend door middel van interactie met enter(), update() en exit(). 
+De opdracht is het maken van een data visualisatie (met de d3 library) gebaseerd op gegeven data waar data kunnen worden verkend door middel van interactie met enter(), update() en exit(). De data die hier gebruikt wordt komt van de LastFM API, die ik heb gebruikt bij functional-programming. Het concept is een barchart die de top 20 favoriete liedjes laat zien van een gebruiker gesorteerd op aantal keer geluisterd. Ook kan dit veranderd worden van een top 20 t/m een top 5.
 
