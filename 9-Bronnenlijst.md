@@ -27,3 +27,6 @@ GitHub - Razpudding/svg-experiment: A little experiment to play with SVG element
 GeeksforGeeks. (2020, 19 augustus). D3.js scaleLinear() method. Geraadpleegd op 16 november 2021, van https://www.geeksforgeeks.org/d3-js-scalelinear-method/
 
 GeeksforGeeks. (2019, 30 juli). D3.js | d3.scaleBand() Function. Geraadpleegd op 16 november 2021, van https://www.geeksforgeeks.org/d3-js-d3-scaleband-function/
+
+Understanding D3 domain and ranges. (2017, 23 maart). Stack Overflow. Geraadpleegd op 16 november 2021, van https://stackoverflow.com/questions/42973502/understanding-d3-domain-and-ranges
+
