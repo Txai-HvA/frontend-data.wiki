@@ -10,3 +10,6 @@ mask - SVG: Scalable Vector Graphics | MDN. (2021, 23 september). MDN. Geraadple
 
 Enter, exit and update. (2021, 12 mei). D3 in Depth. Geraadpleegd op 16 november 2021, van https://www.d3indepth.com/enterexit/
 
+Data joins. (2021, 11 mei). D3 in Depth. Geraadpleegd op 16 november 2021, van https://www.d3indepth.com/datajoins/
+
+
