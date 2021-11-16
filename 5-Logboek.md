@@ -60,7 +60,9 @@ Als het aantal nummers veranderd wordt, worden de afbeeldingen en labels nu mee 
 
 # Dag 7 (16 november)
 
-.
+Vandaag heb ik mijn wiki geupdate aan de hand van de gekregen [feedback](https://github.com/Txai-HvA/frontend-data/wiki/6-Peer-Review). Verder heb ik meer comments toegevoegd en mijn code meer in aparte functies opgesplitst. Ook heb ik de positionering van de labels gefixed.
+
+d3.select(filterAmountOfSongs).on("change", function()) verwijderd, want d3.select(filterAmountOfSongs).on("input", function()) was al genoeg.
 
 # Dag 8 (17 november)
 
