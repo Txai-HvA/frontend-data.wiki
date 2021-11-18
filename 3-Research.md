@@ -142,12 +142,24 @@ In mijn code hieronder zijn dat 0 & 20.
 
 ## .scaleQuantize()
 
-scaleQuantize accepteert continue input en output een aantal discrete hoeveelheden die worden gedefinieerd door de range (D3 in Depth, 2021). In het geval van mijn code hieronder is de range "#a5ffef", "#cdf564", "#cb1582", "#191414" & "#ffffff". In het domain gaat van 0 t/m 20. Er zijn 20 bars en 5 kleuren. Dat houdt in dat elke 4 bars een andere kleur krijgen.
+.scaleQuantize accepteert continue input en output een aantal discrete hoeveelheden die worden gedefinieerd door de range (D3 in Depth, 2021). In het geval van mijn code hieronder is de range "#a5ffef", "#cdf564", "#cb1582", "#191414" & "#ffffff". In het domain gaat van 0 t/m 20. Er zijn 20 bars en 5 kleuren. Dat houdt in dat elke 4 bars een andere kleur krijgen.
 
 ```javascript
   let quantizeScaleBars = d3.scaleQuantize()
     .domain([0, 20])
       .range(["#a5ffef", "#cdf564", "#cb1582", "#191414", "#ffffff"]);
+```
+
+## .scaleOrdinal()
+
+De .scaleOrdinal() methode wordt gebruikt om de ordinale schaal met de gegeven range en domain te maken en terug te geven. Als de domain en de range niet zijn gegeven, worden beide ingesteld op lege array. Dit soort schalen hebben een discreet domain en range (GeeksforGeeks, 2020). 
+
+**In mijn code**
+
+```javascript
+  let ordinalScalePie = d3.scaleOrdinal()
+    .domain(new_data)
+      .range(["#cdf564", "#4100f5", "#cb1582", "#191414", "#ffffff"]);
 ```
 
 
