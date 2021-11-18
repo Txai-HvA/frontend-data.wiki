@@ -76,7 +76,7 @@ Ik ben nu bezig een [pie](https://www.d3-graph-gallery.com/graph/pie_annotation.
 
 # Dag 9 (18 november)
 
-.
+Vandaag heb ik de styling aangepast, door mijn code heen gekeken en geoptimaliseerd. Verder heb ik de wiki en README geupdate. Ook heb ik gewerkt aan de pie chart.
 
 
 # Dag 10 (19 november)
