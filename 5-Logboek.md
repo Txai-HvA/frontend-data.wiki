@@ -16,7 +16,7 @@ Verder heb ik schetsen gemaakt van de grafieken die ik wil maken met d3. De graf
 
 # Dag 2 (9 november)
 
-Vandaag heb ik [D3-Node](https://www.npmjs.com/package/d3-node) package geinstalleerd. Bij de semi-live coding sessie werd npm afgeraden, dus ben ik het maar niet gaan gebruiken. 
+Vandaag heb ik [D3-Node](https://www.npmjs.com/package/d3-node) package geïnstalleerd. Bij de semi-live coding sessie werd npm afgeraden, dus ben ik het maar niet gaan gebruiken. 
 
 Ik heb naar een tutorials gekeken over d3. De [eerste](https://www.youtube.com/watch?v=BDpBAFvdjYo) was goed te volgen, maar die maakte niet gebruik van geen enter(), update() en exit(). Vervolgens ben ik gaan kijken naar de [tutorial](https://www.sgratzl.com/d3tutorial/) van Samuel Gratzl. Ik ben dit gaan aanpassen zodat dit gaat werken met mijn data en ik ben begonnen met het maken van filters. Op dit moment werken de filters niet tegelijk. Ook heb ik geprobeerd een plaatje toe te voegen per bar, maar dat is nog niet gelukt. Waarschijnlijk ga ik morgen kijken hoe ik het laat werken met de LastFM data.
 
@@ -31,7 +31,7 @@ Door middel van quantizeScale heb ik de bars verschillende kleuren gegeven (per 
 Wat ik nog voor elkaar wil krijgen:
 - playCount in de bar
 - cover foto van het liedje of artiest tussen de naam en bar
-- animatie waarbij de de bars 1 voor 1 in sliden van beneden naar boven
+- animatie waarbij de bars 1 voor 1 in sliden van beneden naar boven
 
 # Dag 4 (11 november)
 
@@ -49,10 +49,10 @@ Namen worden meer naar links verplaatst naast de afbeeldingen. De x axis lijn is
 
 Vandaag heb ik de playCount labels op de bars gekregen door te kijken naar 3 verschillende bronnen ([1](http://jsfiddle.net/enigmarm/3HL4a/13/), [2](https://stackoverflow.com/questions/42491106/add-labels-to-bar-chart-d3), [3](http://bl.ocks.org/chule/8097388))
 
-Verder heb ik er voor gezorgt dat de labels [infaden](https://stackoverflow.com/questions/43300959/d3-ease-fade-image-in). Ik ben van een top 50 favorite songs naar top 20 gegaan, omdat het te veel tekst is.
+Verder heb ik er voor gezorgd dat de labels [infaden](https://stackoverflow.com/questions/43300959/d3-ease-fade-image-in). Ik ben van een top 50 favorite songs naar top 20 gegaan, omdat het te veel tekst is.
 
 Wat ik nog wil doen:
-- Als het aantal nummers veranderd wordt, moeten de afbeeldingen en labels meescalen
+- Als het aantal nummers veranderd wordt, moeten de afbeeldingen en labels mee scalen
 
 # Dag 6 (15 november)
 
@@ -76,7 +76,7 @@ Ik ben nu bezig een [pie](https://www.d3-graph-gallery.com/graph/pie_annotation.
 
 # Dag 9 (18 november)
 
-Vandaag heb ik de styling aangepast, door mijn code heen gekeken en geoptimaliseerd. Verder heb ik de wiki en README geupdate. Ook heb ik gewerkt aan de pie chart.
+Vandaag heb ik de styling aangepast en mijn code verbeterd. Verder heb ik de wiki en README geupdate. Ook heb ik gewerkt aan de pie chart.
 
 
 # Dag 10 (19 november)
