@@ -37,3 +37,5 @@ Link in D3 bar chart. (2015, 31 augustus). Stack Overflow. Geraadpleegd op 17 no
 window.location.href and window.open () methods in JavaScript. (2011, 16 augustus). Stack Overflow. Geraadpleegd op 17 november 2021, van https://stackoverflow.com/questions/7077770/window-location-href-and-window-open-methods-in-javascript
 
 Holtz, Y. (z.d.). Pie chart with annotation in d3.js. D3.Js Graph Gallery. Geraadpleegd op 18 november 2021, van https://www.d3-graph-gallery.com/graph/pie_annotation.html
+
+GeeksforGeeks. (2020b, september 18). D3.js scaleOrdinal() Function. Geraadpleegd op 18 november 2021, van https://www.geeksforgeeks.org/d3-js-scaleordinal-function/
