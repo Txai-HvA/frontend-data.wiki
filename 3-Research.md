@@ -176,6 +176,8 @@ De .arch() methode creëert een cirkel waar .innerRadius() het gat in het midden
 
 De arc.centroid() methode wordt gebruikt om het middelpunt van de middellijn van de arc te berekenen. Het middelpunt dat wordt gegenereerd, wordt berekend met (startAngle+endAngle)/2 en (innerRadius+outerRadius)/2 (GeeksforGeeks, 2020).
 
+**In mijn code**
+
 ```javascript
   //Slices Text
   userSongPieChartSVG
