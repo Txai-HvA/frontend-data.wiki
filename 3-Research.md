@@ -162,7 +162,14 @@ De .scaleOrdinal() methode wordt gebruikt om de ordinale schaal met de gegeven r
       .range(["#cdf564", "#4100f5", "#cb1582", "#191414", "#ffffff"]);
 ```
 
+## .arc()
 
+De .arch() methode creëert een cirkel waar .innerRadius() het gat in het midden aangeeft en .outerRadius() de radius aangeeft.
 
+**In mijn code**
+
+```javascript
+  let arcGenerator = d3.arc().innerRadius(90).outerRadius(radius);
+```
 
 
