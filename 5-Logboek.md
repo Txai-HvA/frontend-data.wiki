@@ -66,7 +66,13 @@ d3.select(filterAmountOfSongs).on("change", function()) verwijderd, want d3.sele
 
 # Dag 8 (17 november)
 
-.
+Als je nu op een bar of image klinkt, wordt er gelinkt naar het bijbehorende liedje ([1](https://stackoverflow.com/questions/32305898/link-in-d3-bar-chart), [2](https://stackoverflow.com/questions/7077770/window-location-href-and-window-open-methods-in-javascript)).
+
+Verder kan je nu de sorting van de barchart veranderen:
+- High-Low playcount
+- Low-High playcount
+
+Ik ben nu bezig een [pie](https://www.d3-graph-gallery.com/graph/pie_annotation.html) chart er in te zetten voor de favoriete artiesten van een user.
 
 # Dag 9 (18 november)
 
