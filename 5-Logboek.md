@@ -38,7 +38,7 @@ Wat ik nog voor elkaar wil krijgen:
 Vandaag heb ik wat animaties toegevoegd aan de barchart. Ook is het gelukt om [afbeeldingen](http://bl.ocks.org/hwangmoretime/c2c7128c5226f9199f87) naast de bars te krijgen. Helaas blijkt het dat LastFM hun API heeft gewijzigd waardoor 
 er geen cover afbeeldingen kunnen worden opgehaald:
 
-We’ve made changes to our API in order to limit abuse and improve the service for everyone, in line with our API Terms of Use.
+> We’ve made changes to our API in order to limit abuse and improve the service for everyone, in line with our API Terms of Use.
 While we allow API users to have access to a lot of data through the API, it has always been against our API Terms of Use for third parties to use audio, audiovisual, images or artwork. In some instances, some data may have been indirectly accessible through a small number of API calls, and so as part of the recent API clean-up, we have corrected that anomaly. If your application is affected, please refer to our API Terms of Use to ensure your compliance.
 
 Namen worden meer naar links verplaatst naast de afbeeldingen. De x axis lijn is nu verborgen, omdat ik het aantal plays in de bars wil hebben. Ook is de y axis lijn verborgen. 
