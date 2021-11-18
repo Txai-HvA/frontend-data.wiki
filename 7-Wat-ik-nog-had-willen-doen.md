@@ -3,3 +3,4 @@ De volgende punten had ik nog willen doen:
 - Nog een barchart voor de top 20 liedjes van een specifiek genre
 - Nog een piechart voor de top 5 artiesten van een specifiek genre
 - Legenda bij de pie chart op een andere manier implementeren
+- bar chart filters werken niet tegelijk
