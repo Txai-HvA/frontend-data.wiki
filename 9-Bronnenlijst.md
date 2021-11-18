@@ -35,3 +35,5 @@ Scale functions. (2021, 12 mei). D3 in Depth. Geraadpleegd op 16 november 2021, 
 Link in D3 bar chart. (2015, 31 augustus). Stack Overflow. Geraadpleegd op 17 november 2021, van https://stackoverflow.com/questions/32305898/link-in-d3-bar-chart
 
 window.location.href and window.open () methods in JavaScript. (2011, 16 augustus). Stack Overflow. Geraadpleegd op 17 november 2021, van https://stackoverflow.com/questions/7077770/window-location-href-and-window-open-methods-in-javascript
+
+Holtz, Y. (z.d.). Pie chart with annotation in d3.js. D3.Js Graph Gallery. Geraadpleegd op 18 november 2021, van https://www.d3-graph-gallery.com/graph/pie_annotation.html
