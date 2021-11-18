@@ -164,7 +164,7 @@ De .scaleOrdinal() methode wordt gebruikt om de ordinale schaal met de gegeven r
 
 ## .arc()
 
-De .arch() methode creëert een cirkel waar .innerRadius() het gat in het midden aangeeft en .outerRadius() de radius aangeeft.
+De .arch() methode creëert een cirkel waar .innerRadius() het gat in het midden aangeeft en .outerRadius() de radius aangeeft (Edupala, 2020).
 
 **In mijn code**
 
