@@ -39,3 +39,5 @@ window.location.href and window.open () methods in JavaScript. (2011, 16 augustu
 Holtz, Y. (z.d.). Pie chart with annotation in d3.js. D3.Js Graph Gallery. Geraadpleegd op 18 november 2021, van https://www.d3-graph-gallery.com/graph/pie_annotation.html
 
 GeeksforGeeks. (2020b, september 18). D3.js scaleOrdinal() Function. Geraadpleegd op 18 november 2021, van https://www.geeksforgeeks.org/d3-js-scaleordinal-function/
+
+N. (2020, 4 november). D3 Arc Generator for Pie and Donut Chart. Edupala. Geraadpleegd op 18 november 2021, van https://edupala.com/d3-arc-generator-for-pie-and-donut-chart/
