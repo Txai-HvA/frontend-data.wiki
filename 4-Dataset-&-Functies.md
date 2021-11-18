@@ -170,10 +170,10 @@ d3.select(filterAmountOfSongs).on("input", function() {
   const newSize = d3.select(this).property("value");  
     
   if(newSize => 5 && newSize <= 20) {
-      const filtered_data = data.slice(0, newSize);//Cuts off the rows that are below newSize 
+      const filtered_data = dataSongs.slice(0, newSize);//Cuts off the rows that are below newSize 
       updateBarChart(filtered_data); //Update the chart with all the filtered data
   } else {
-      updateBarChart(data); //Update the chart with all the data
+      updateBarChart(dataSongs); //Update the chart with all the data
   }
 });
 ```
@@ -186,10 +186,11 @@ Sorteert de barchart van hoog naar laag aantal plays of laag naar hoog aantal pl
 d3.select(filterSort).on("change", function() {
   const selectedOption = d3.select(this).property("value");  
   if(selectedOption == "HighLowPlayCount") {
-    data = sortFromHighToLow(data);
+    dataSongs = sortFromHighToLow(dataSongs);
   } else if(selectedOption == "LowHighPlayCount") {
-    data = sortFromLowToHigh(data);
+    dataSongs = sortFromLowToHigh(dataSongs);
   }
-  updateBarChart(data);
+  updateBarChart(dataSongs);
 });
+
 ```
