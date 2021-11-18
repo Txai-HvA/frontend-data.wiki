@@ -172,4 +172,19 @@ De .arch() methode creëert een cirkel waar .innerRadius() het gat in het midden
   let arcGenerator = d3.arc().innerRadius(90).outerRadius(radius);
 ```
 
+## arc.centroid()
+
+De arc.centroid() methode wordt gebruikt om het middelpunt van de middellijn van de arc te berekenen. Het middelpunt dat wordt gegenereerd, wordt berekend met (startAngle+endAngle)/2 en (innerRadius+outerRadius)/2 (GeeksforGeeks, 2020).
+
+```javascript
+  //Slices Text
+  userSongPieChartSVG
+    .selectAll("slices")
+    .data(data_ready)
+    .enter()
+      .append("text")
+      .text((d) => d.value)
+      .attr("transform", (d) => `translate( ${arcGenerator.centroid(d)})`)
+      .attr("fill", (d) => ordinalScaleText(d.value));
+```
 
